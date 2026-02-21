@@ -1,0 +1,109 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mis XV Años</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" loop>
+  <source src="music/Dreaming Of You - Selena (Lyrics).mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn">🎵 Play Music</button>
+
+<div class="decorations"></div>
+
+<!-- Envelope Section -->
+<section class="envelope-section">
+  <div class="envelope" id="envelope">
+    <div class="flap"></div>
+    <div class="letter">
+      <h1>You're Invited</h1>
+      <p>Click or Scroll to open 💌</p>
+    </div>
+  </div>
+</section>
+
+<section class="card hidden">
+  <h1>Mis XV Años</h1>
+  <h2>Angie Martinez</h2>
+  <p>Save the Date</p>
+  <p>June 27, 2026</p>
+
+  <img src="images/photo1.jpeg" class="invite-photo" alt="Quince Photo">
+</section>
+
+<section class="details hidden">
+  <h2>A Magical Night</h2>
+  <p>Please join us for an unforgettable celebration filled with love and joy.</p>
+</section>
+
+<section class="countdown hidden">
+  <h2>Countdown to My Quince</h2>
+
+  <div class="timer">
+    <div class="time-box">
+      <span id="days">00</span>
+      <label>Days</label>
+    </div>
+
+    <div class="heart">💗</div>
+
+    <div class="time-box">
+      <span id="hours">00</span>
+      <label>Hours</label>
+    </div>
+
+    <div class="heart">🎀</div>
+
+    <div class="time-box">
+      <span id="minutes">00</span>
+      <label>Minutes</label>
+    </div>
+
+    <div class="heart">💌</div>
+
+    <div class="time-box">
+      <span id="seconds">00</span>
+      <label>Seconds</label>
+    </div>
+  </div>
+</section>
+
+<section class="rsvp hidden">
+  <h2>RSVP</h2>
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="number" name="guests" placeholder="Guests" required>
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section class="location hidden">
+  <h2>Venue</h2>
+  <p>McDonald's Orlando</p>
+
+  <!-- Google Maps embed code you copied goes here -->
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4161.140721635595!2d-81.47399782398841!3d28.450472792323893!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e77e5534ccb6bb%3A0x7e45cfcb49c75afa!2sMcDonald&#39;s!5e1!3m2!1sen!2sus!4v1771716566884!5m2!1sen!2sus" width="600" 
+      width="100%"
+      height="350"
+      style="border:0;"
+      allowfullscreen=""
+      loading="lazy"
+    ></iframe>
+  </div>
+</section>
+
+<footer>
+  <p>With love 💗</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

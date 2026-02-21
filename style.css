@@ -1,0 +1,210 @@
+body {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  background: linear-gradient(#ffe4ec, #fff0f5);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+#musicBtn {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: pink;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+/* Envelope Section */
+.envelope-section {
+  height: 120vh; /* makes scroll possible */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.envelope {
+  width: 300px;
+  height: 200px;
+  position: relative;
+  background: #ffd6e8;
+  border-radius: 0 0 20px 20px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255,105,180,0.4);
+  cursor: pointer;
+}
+
+/* flap */
+.flap {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: #ffc0d9;
+  clip-path: polygon(0 0, 100% 0, 50% 60%);
+  transform-origin: top;
+  transition: transform 1.5s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+/* letter */
+.letter {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  padding: 20px;
+  z-index: 2;
+}
+
+.letter h1 {
+  font-family: 'Great Vibes', cursive;
+  color: #c86b9b;
+}
+
+/* opened state */
+.envelope.open .flap {
+  transform: rotateX(180deg);
+}
+
+/* sections */
+section {
+  min-height: 100vh;
+  padding: 60px 20px;
+}
+
+/* invitation card */
+.card {
+  background: white;
+  margin: auto;
+  width: 300px;
+  padding: 40px;
+  border-radius: 30px;
+  box-shadow: 0 0 25px rgba(255,105,180,0.4);
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  color: #c86b9b;
+}
+
+h2 {
+  color: #c86b9b;
+}
+
+input, button {
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  margin: 10px;
+}
+
+button {
+  background: pink;
+}
+
+/* slideshow */
+img {
+  width: 280px;
+  border-radius: 20px;
+}
+
+/* Scroll animation */
+.hidden {
+  opacity: 0;
+  transform: translateY(80px) scale(0.9);
+  transition: all 1.3s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Floating hearts & bows */
+.decorations span {
+  position: fixed;
+  bottom: -50px;
+  animation: floatUp linear infinite;
+}
+
+.decorations img {
+  width: 30px;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-110vh); }
+}
+
+footer {
+  padding: 20px;
+  color: #c86b9b;
+}
+.invite-photo {
+  width: 200px;
+  border-radius: 20px;
+  margin-top: 15px;
+  box-shadow: 0 0 15px rgba(255,105,180,0.4);
+}
+.envelope.open .flap {
+  transform: rotateX(180deg);
+  transition: transform 1.5s cubic-bezier(.68,-0.55,.27,1.55);
+}
+.map-container {
+  margin: 20px auto;
+  width: 90%;
+  border: 5px solid #ffc0d9;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(255,105,180,0.3);
+}
+.timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.time-box {
+  background: #fff;
+  padding: 15px 18px;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(255,105,180,0.4);
+  min-width: 70px;
+  animation: bounce 2s infinite;
+}
+
+.time-box span {
+  font-size: 26px;
+  font-weight: bold;
+  color: #c86b9b;
+  display: block;
+}
+
+.time-box label {
+  font-size: 12px;
+  color: #c86b9b;
+}
+
+.heart {
+  font-size: 22px;
+  animation: pulse 1.5s infinite;
+}
+
+/* Bounce animation */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+/* Heart pulse */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+  100% { transform: scale(1); }
+}
